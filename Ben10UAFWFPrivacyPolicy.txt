@@ -1,0 +1,18 @@
+Privacy Policy for Ben 10 UAF Watch Face
+
+Last Updated: May 5 2026
+
+1. Introduction
+This privacy policy applies to the Ben 10 UAF Watch Face for Wear OS, created by bunnycou. We are committed to protecting your privacy.
+
+2. Information Collection and Use
+Our watch face does not collect, store, or transmit any personal information, user data, or sensitive information.  
+
+    Personal Data: We do not collect names, email addresses, or contact information.  
+
+    Sensor Data: If the watch face displays heart rate or step counts, this data is processed locally on your device only to display it on the watch face. It is never stored or sent to any external servers.  
+
+    Location Data: If the watch face displays weather, it may request location access. This data is used only to fetch weather for your current area and is not stored or shared.
+
+3. Third-Party Services
+We do not use any third-party analytics, advertising, or tracking software.
